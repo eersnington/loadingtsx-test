@@ -1,5 +1,7 @@
 import Link from "next/link";
 
+export const dynamic = "force-dynamic";
+
 async function fetchData() {
   await new Promise((resolve) => setTimeout(resolve, 3000));
   return { message: "Data loaded from server" };
